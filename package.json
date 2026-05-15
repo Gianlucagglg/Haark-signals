@@ -1,0 +1,27 @@
+{
+  "name": "haark-signals",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Haark Signals — Chrome extension that detects actionable signals on top of HubSpot / Salesforce / Pipedrive.",
+  "workspaces": [
+    "extension"
+  ],
+  "scripts": {
+    "install:extension": "npm --workspace extension install",
+    "dev:extension": "npm --workspace extension run dev",
+    "build:extension": "npm --workspace extension run build",
+    "package:extension": "npm --workspace extension run package",
+    "supabase:start": "supabase start",
+    "supabase:stop": "supabase stop",
+    "supabase:reset": "supabase db reset",
+    "supabase:deploy": "supabase functions deploy",
+    "supabase:serve": "supabase functions serve"
+  },
+  "engines": {
+    "node": ">=20.10.0 <23",
+    "npm": ">=10"
+  },
+  "overrides": {
+    "@parcel/watcher": "2.4.1"
+  }
+}

@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Plasmo / build outputs
+.plasmo/
+build/
+dist/
+out/
+
+# Environment
+.env
+.env.local
+.env.*.local
+extension/.env*
+!extension/.env.example
+!.env.example
+
+# Supabase
+supabase/.branches/
+supabase/.temp/
+supabase/.env
+.supabase/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Tests / coverage
+coverage/
+
+# Misc
+*.tsbuildinfo

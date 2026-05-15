@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Reset and base — content scripts are injected via Plasmo's Shadow
+   DOM mount, so global resets here stay scoped to our UI. */
+@layer base {
+  :host,
+  html {
+    font-family: -apple-system, system-ui, "Segoe UI", Helvetica, Arial,
+      sans-serif;
+    color: theme("colors.haark.ink");
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .hs-btn {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-lg text-sm font-medium transition-colors;
+  }
+  .hs-btn-primary {
+    @apply hs-btn bg-haark-blue text-white hover:bg-haark-blue-soft;
+  }
+  .hs-btn-accent {
+    @apply hs-btn bg-haark-yellow text-haark-blue hover:bg-haark-yellow-soft;
+  }
+  .hs-btn-ghost {
+    @apply hs-btn bg-transparent text-haark-slate hover:bg-haark-panel;
+  }
+  .hs-btn-outline {
+    @apply hs-btn border border-haark-line text-haark-ink hover:bg-haark-panel;
+  }
+  .hs-card {
+    @apply bg-white border border-haark-line rounded-panel shadow-card p-4;
+  }
+  .hs-chip {
+    @apply inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-medium;
+  }
+}
